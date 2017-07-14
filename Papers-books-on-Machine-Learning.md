@@ -8,4 +8,5 @@ MODELS
 
 INTRODUCTION TO MACHINE LEARNING
 * https://archive.org/details/cs231n-CNNs
+* https://www.youtube.com/watch?v=V8JDMkARdfU&index=7&list=PLlJy-eBtNFt6EuMxFYRiNRS07MCWN5UIA
 * http://neuralnetworksanddeeplearning.com/ 
