@@ -5,3 +5,7 @@ OBJECT IDENTIFICATION IN IMAGES
 
 MODELS
 * https://arxiv.org/pdf/1512.00567.pdf (Inception)
+
+INTRODUCTION TO MACHINE LEARNING
+* https://archive.org/details/cs231n-CNNs
+* http://neuralnetworksanddeeplearning.com/ 
