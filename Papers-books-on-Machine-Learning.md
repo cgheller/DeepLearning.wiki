@@ -4,7 +4,7 @@ OBJECT IDENTIFICATION IN IMAGES
 * http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Erhan_Scalable_Object_Detection_2014_CVPR_paper.pdf
 
 DENOISING
-* http://advances.sciencemag.org/content/1/7/e1500163
+* http://advances.sciencemag.org/content/1/7/e1500163 (Horenko method)
 
 MODELS
 * https://arxiv.org/pdf/1512.00567.pdf (Inception)
