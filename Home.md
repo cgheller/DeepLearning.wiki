@@ -1,1 +1,1 @@
-Welcome to the DeepLearning wiki!
+[[Deep Learning resources repository|Deep Learning resources repository]]
