@@ -14,3 +14,5 @@ INTRODUCTION TO MACHINE LEARNING
 * https://archive.org/details/cs231n-CNNs (Stanford lectures)
 * https://www.youtube.com/watch?v=V8JDMkARdfU&index=7&list=PLlJy-eBtNFt6EuMxFYRiNRS07MCWN5UIA (Stanford lectures)
 * http://neuralnetworksanddeeplearning.com/ 
+* https://www.iro.umontreal.ca/~vincentp/ift3395/lectures/backprop_old.pdf (original paper on back-propagation)
+* http://www.cs.toronto.edu/~fritz/absps/pdp8.pdf (still on back-propagation)
