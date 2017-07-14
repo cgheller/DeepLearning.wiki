@@ -2,6 +2,7 @@ OBJECT IDENTIFICATION IN IMAGES
 * https://pdfs.semanticscholar.org/713f/73ce5c3013d9fb796c21b981dc6629af0bd5.pdf
 * https://arxiv.org/pdf/1506.01497.pdf
 * http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Erhan_Scalable_Object_Detection_2014_CVPR_paper.pdf
+* https://medium.com/ilenze-com/object-detection-using-deep-learning-for-advanced-users-part-1-183bbbb08b19
 
 DENOISING
 * http://advances.sciencemag.org/content/1/7/e1500163 (Horenko method)
