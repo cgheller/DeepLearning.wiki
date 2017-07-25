@@ -1,0 +1,1 @@
+* Next Generation Cloud Computing: New Trends and Research Directions, https://arxiv.org/abs/1707.07452
